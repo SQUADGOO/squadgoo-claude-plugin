@@ -1,6 +1,6 @@
 ---
 name: check-my-squadgoo-day
-description: Summarise what needs the member's attention on SquadGoo today. Use when the user asks "what's happening on SquadGoo", "check my SquadGoo day", "what needs my attention", or wants a quick catch-up on offers, jobs, requests, notifications and wallet.
+description: "Summarise what needs the member's attention on SquadGoo today. Use when the user asks \"what's happening on SquadGoo\", \"check my SquadGoo day\", \"what needs my attention\", or wants a quick catch-up on offers, jobs, requests, notifications and wallet."
 ---
 
 # Check my SquadGoo day

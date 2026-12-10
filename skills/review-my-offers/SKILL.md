@@ -1,6 +1,6 @@
 ---
 name: review-my-offers
-description: Review the member's SquadGoo offers, invites, quotes or requests and their status, in plain language. Use when the user asks about their SquadGoo offers, job offers, invites, quotes, requests, what is pending, or why they have no offers.
+description: "Review the member's SquadGoo offers, invites, quotes or requests and their status, in plain language. Use when the user asks about their SquadGoo offers, job offers, invites, quotes, requests, what is pending, or why they have no offers."
 ---
 
 # Review my offers

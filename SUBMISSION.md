@@ -25,7 +25,7 @@ Nothing has been submitted, committed or published. Prepared 11 Dec 2026.
 - Name `squadgoo`, display name SquadGoo, version 1.0.0 (raise with every release)
 - Description: Check your SquadGoo work and hiring account from Claude: offers, jobs, requests, wallet and notifications. Prepare everyday actions that you confirm.
 - README: README.md (over 40 words, no listing claims about being official)
-- Icon: assets/icon.png (512x512)
+- Icon: .claude-plugin/icon.png (512x512)
 - Links: documentation https://www.squadgoo.com.au/ai-connections , support https://www.squadgoo.com.au/support , privacy https://www.squadgoo.com.au/privacy , terms https://www.squadgoo.com.au/terms
 
 **Data handling (suggested answers; confirm they are true before submitting):**

@@ -1,6 +1,6 @@
 ---
 name: connection-and-access
-description: Help with the SquadGoo connection itself: what Claude can see or do, switching to read-only, signing in, or disconnecting. Use when the user asks what the SquadGoo connector can access, wants to stop changes being made, or has a sign-in or permission problem.
+description: "Help with the SquadGoo connection itself: what Claude can see or do, switching to read-only, signing in, or disconnecting. Use when the user asks what the SquadGoo connector can access, wants to stop changes being made, or has a sign-in or permission problem."
 ---
 
 # Connection and access

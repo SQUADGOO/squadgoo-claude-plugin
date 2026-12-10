@@ -1,6 +1,6 @@
 ---
 name: wallet-and-sg-coins
-description: Explain the member's SquadGoo wallet, SG Coins balance and recent activity. Use when the user asks about their SquadGoo wallet, SG Coins, balance, fees, holds or recent transactions.
+description: "Explain the member's SquadGoo wallet, SG Coins balance and recent activity. Use when the user asks about their SquadGoo wallet, SG Coins, balance, fees, holds or recent transactions."
 ---
 
 # Wallet and SG Coins

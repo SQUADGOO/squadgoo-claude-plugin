@@ -17,7 +17,7 @@
     "shifts",
     "australia"
   ],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://www.squadgoo.com.au/ai-connections",
   "supportUrl": "https://www.squadgoo.com.au/support",
   "privacyPolicyUrl": "https://www.squadgoo.com.au/privacy",

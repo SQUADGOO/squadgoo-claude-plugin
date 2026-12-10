@@ -1,6 +1,6 @@
 ---
 name: prepare-an-action-safely
-description: Safely carry out an everyday SquadGoo change (such as marking notifications read or updating a profile) using the prepare then confirm flow. Use whenever the user asks Claude to change something in their SquadGoo account.
+description: "Safely carry out an everyday SquadGoo change (such as marking notifications read or updating a profile) using the prepare then confirm flow. Use whenever the user asks Claude to change something in their SquadGoo account."
 ---
 
 # Prepare an action safely
