@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "squadgoo": {
+      "type": "http",
+      "url": "https://api.squadgoo.com.au/mcp"
+    }
+  }
+}

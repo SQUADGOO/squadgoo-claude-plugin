@@ -1,0 +1,25 @@
+{
+  "name": "squadgoo",
+  "displayName": "SquadGoo",
+  "version": "1.0.0",
+  "description": "Check your SquadGoo work and hiring account from Claude: offers, jobs, requests, wallet and notifications. Prepare everyday actions that you confirm.",
+  "author": {
+    "name": "SquadGoo Pty Ltd",
+    "email": "support@squadgoo.com.au",
+    "url": "https://www.squadgoo.com.au"
+  },
+  "homepage": "https://www.squadgoo.com.au",
+  "license": "MIT",
+  "keywords": [
+    "squadgoo",
+    "jobs",
+    "hiring",
+    "shifts",
+    "australia"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://www.squadgoo.com.au/ai-connections",
+  "supportUrl": "https://www.squadgoo.com.au/support",
+  "privacyPolicyUrl": "https://www.squadgoo.com.au/privacy",
+  "termsOfServiceUrl": "https://www.squadgoo.com.au/terms"
+}
