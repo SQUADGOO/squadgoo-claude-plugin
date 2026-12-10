@@ -9,6 +9,7 @@
     "url": "https://www.squadgoo.com.au"
   },
   "homepage": "https://www.squadgoo.com.au",
+  "repository": "https://github.com/SQUADGOO/squadgoo-claude-plugin",
   "license": "MIT",
   "keywords": [
     "squadgoo",
