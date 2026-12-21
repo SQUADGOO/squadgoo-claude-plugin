@@ -1,4 +1,4 @@
-# SquadGoo plugin for Claude
+# SquadGoo: Jobs & Marketplace
 
 SquadGoo is an Australian marketplace that connects recruiters, businesses, service providers and customers with verified jobseekers for shifts and tasks. This plugin connects Claude to a member's own SquadGoo account and teaches Claude to use the SquadGoo connector well.
 
