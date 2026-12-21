@@ -8,7 +8,7 @@ Nothing has been submitted, committed or published. Prepared 11 Dec 2026.
 - **A GitHub repository is required.** The directory reads plugins from github.com, and your GitHub account must be connected on claude.ai with push access. The repo may be private while validating and submitting, but **must be public before the listing goes live**. For a private repo the Claude GitHub App must be installed and you accept source upload for scanning.
 - Plan and role: any paid Claude plan; on Team/Enterprise the Owner submits (as for the connector).
 - Checklist: https://claude.com/docs/plugins/pre-submission-checklist
-- Manifest fields: https://code.claude.com/docs/en/plugins/manifest-reference (icon, documentationUrl, supportUrl, privacyPolicyUrl, termsOfServiceUrl are read from plugin.json for the listing).
+- Manifest fields: https://code.claude.com/docs/en/plugins/manifest-reference (documentationUrl, supportUrl, privacyPolicyUrl, termsOfServiceUrl are read from plugin.json for the listing).
 - Policy and terms: Anthropic Software Directory Policy and Terms (linked from the submit page).
 
 ## Decisions only you can make
@@ -25,7 +25,6 @@ Nothing has been submitted, committed or published. Prepared 11 Dec 2026.
 - Name `squadgoo`, display name SquadGoo, version 1.0.0 (raise with every release)
 - Description: Check your SquadGoo work and hiring account from Claude: offers, jobs, requests, wallet and notifications. Prepare everyday actions that you confirm.
 - README: README.md (over 40 words, no listing claims about being official)
-- Icon: .claude-plugin/icon.png (512x512)
 - Links: documentation https://www.squadgoo.com.au/ai-connections , support https://www.squadgoo.com.au/support , privacy https://www.squadgoo.com.au/privacy , terms https://www.squadgoo.com.au/terms
 
 **Data handling (suggested answers; confirm they are true before submitting):**
@@ -42,7 +41,7 @@ Nothing has been submitted, committed or published. Prepared 11 Dec 2026.
 
 - `claude plugin validate ./claude-plugin-squadgoo --strict` : passed (Claude Code 2.1.292).
 - No scripts, hooks, launchers, binaries or secrets. `.mcp.json` is a plain `https` remote server with no headers.
-- README over 40 words, LICENSE present, no .DS_Store, one icon PNG only, all files text except the icon.
+- README over 40 words, LICENSE present, no .DS_Store, all files text except one PNG.
 - Name `squadgoo` is the distinctive product name. Risk: portal reports "Name is taken" if the name is already used by another organisation; the connector listing is separate and should not clash.
 
 ## Things to watch
