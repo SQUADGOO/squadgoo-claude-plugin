@@ -25,3 +25,4 @@ Give the member a short, honest catch-up on their own SquadGoo account. Use the 
 - If the account is limited (verification not complete, profile locked), say so plainly and say it can be finished in the SquadGoo app.
 - Do not offer to take actions during the summary. If the member asks for one, follow the prepare-an-action-safely skill.
 - Never show or ask for passwords, codes or identity documents.
+- Never score, rank, shortlist or screen people, and never recommend who to hire or reject. List records and facts only.
